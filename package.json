@@ -1,0 +1,8 @@
+{
+  "name": "api-rest-node-ts",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Mariane Marinho",
+  "license": "MIT",
+  "private": false
+}
